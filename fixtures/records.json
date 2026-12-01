@@ -1,0 +1,152 @@
+{
+  "bench": {
+    "testTicks": [
+      15,
+      60
+    ],
+    "reserveVolume": 14,
+    "totalVolume": 42,
+    "scanTicks": 10,
+    "refTicks": 5,
+    "airFront": [
+      12,
+      19
+    ]
+  },
+  "ratings": {
+    "pump": {
+      "allowedHead": [
+        5,
+        8
+      ],
+      "baseline": [
+        6.8,
+        7.5
+      ]
+    },
+    "generate": {
+      "allowedHead": [
+        3,
+        6
+      ],
+      "baseline": [
+        5.0,
+        5.8
+      ]
+    }
+  },
+  "events": [
+    {
+      "device": "desk",
+      "kind": "kept",
+      "id": "l1",
+      "mode": "generate",
+      "span": [
+        36,
+        54
+      ],
+      "volume": 14
+    },
+    {
+      "device": "machine",
+      "kind": "request",
+      "tick": 16,
+      "target": "generate"
+    },
+    {
+      "device": "machine",
+      "kind": "position",
+      "tick": 21,
+      "value": "generate"
+    },
+    {
+      "device": "pressure",
+      "kind": "diffSign",
+      "tick": 23,
+      "side": "pump"
+    },
+    {
+      "device": "pressure",
+      "kind": "diffSign",
+      "tick": 27,
+      "side": "generate"
+    },
+    {
+      "device": "case",
+      "kind": "burst",
+      "tick": 29,
+      "head": [
+        4.0,
+        4.5
+      ],
+      "amplitude": [
+        15,
+        21
+      ]
+    },
+    {
+      "device": "flow",
+      "kind": "volume",
+      "tick": 30,
+      "since": 21,
+      "range": [
+        9,
+        13
+      ]
+    },
+    {
+      "device": "ref",
+      "kind": "view",
+      "tick": 33,
+      "chamber": "down",
+      "airFraction": [
+        0.02,
+        0.08
+      ]
+    },
+    {
+      "device": "flow",
+      "kind": "volume",
+      "tick": 39,
+      "since": 21,
+      "range": [
+        19,
+        23
+      ]
+    },
+    {
+      "device": "case",
+      "kind": "burst",
+      "tick": 42,
+      "head": [
+        4.1,
+        4.4
+      ],
+      "amplitude": [
+        15,
+        17
+      ]
+    },
+    {
+      "device": "ref",
+      "kind": "view",
+      "tick": 44,
+      "chamber": "up",
+      "airFraction": [
+        0,
+        0.02
+      ]
+    },
+    {
+      "device": "desk",
+      "kind": "ask",
+      "tick": 49,
+      "mode": "generate",
+      "head": [
+        3.7,
+        4.2
+      ],
+      "volume": 15
+    }
+  ]
+}
